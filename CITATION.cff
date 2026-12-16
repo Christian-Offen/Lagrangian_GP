@@ -1,15 +1,17 @@
 cff-version: 1.2.0
-message: "If you use this work, please cite the following article."
-type: article
-title: "Machine learning of continuous and discrete variational ODEs with convergence guarantee and uncertainty quantification"
-authors:
-  - family-names: Offen
-    given-names: Christian
-year: 2026
-month: 9
-journal: "Mathematics of Computation"
-volume: "95"
-issue: "361"
-page-start: 2339
-page-end: 2386
-doi: "10.1090/mcom/4120"
+message: "If you use this work, please cite the article in preferred-citation."
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Offen
+      given-names: Christian
+      orcid: https://orcid.org/0000-0002-5940-8057
+  title: "Machine learning of continuous and discrete variational ODEs with convergence guarantee and uncertainty quantification"
+  journal: "Mathematics of Computation"
+  year: 2026
+  month: 9
+  volume: "95"
+  issue: "361"
+  start: 2339
+  end: 2386
+  doi: "10.1090/mcom/4120"
