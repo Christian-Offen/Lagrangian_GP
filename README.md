@@ -1,14 +1,14 @@
 # Lagrangian_GP
 Accompanying sourcecode for the article
 
-ChristianOffen\
-*Machine learning of continuous and discrete variational ODEs with guaranteed convergence and uncertainty quantifications* (2024)\
-Status: Accepted for publication in *Mathematics of Computation*\
-Preprint: [arXiv:2404.19626](http://arxiv.org/abs/2404.19626)
+  Offen, C. (2026). Machine learning of continuous and discrete variational ODEs with convergence guarantee and uncertainty quantification.
+  *Mathematics of Computation*, 95(361), 2339-2386.\
+  [DOI:10.1090/mcom/4120](https://doi.org/10.1090/mcom/4120)\
+  [arXiv:2404.19626](http://arxiv.org/abs/2404.19626)
 
-[Preprint on ResearchGate](https://dx.doi.org/10.13140/RG.2.2.16171.04646),
+
 [ArXiv author page](https://arxiv.org/a/offen_c_1.html),
-[Research Information System](https://ris.uni-paderborn.de/person/85279)
+[Birmingham Research Profile page](https://research.birmingham.ac.uk/en/persons/christian-offen/)
 
 To reproduce the experiments of the artcile (and more), run
 
@@ -25,3 +25,19 @@ Please refer to .toml files for package versions. The convergence test was run i
 
 ![predicted motions with uncertainty quantification](https://github.com/Christian-Offen/Lagrangian_GP/blob/main/continuous/plots/eye_catcher1.png?raw=true "predicted motions with uncertainty quantification")
 ![predicted Hamiltonian to partially observed system with uncertainty quantification](https://github.com/Christian-Offen/Lagrangian_GP/blob/main/continuous/plots/eye_catcher_2.png?raw=true "predicted Hamiltonian to partially observed system with uncertainty quantification")
+
+# citation (bibtex)
+@article{Offen2026,
+title = "Machine learning of continuous and discrete variational ODEs with convergence guarantee and uncertainty quantification",
+author = "Christian Offen",
+year = "2026",
+month = sep,
+doi = "10.1090/mcom/4120",
+language = "English",
+volume = "95",
+pages = "2339--2386",
+journal = "Mathematics of Computation",
+issn = "0025-5718",
+publisher = "American Mathematical Society",
+number = "361"
+}
